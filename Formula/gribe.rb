@@ -1,9 +1,9 @@
 class Gribe < Formula
   desc "Transcribe audio locally on Apple Silicon"
   homepage "https://github.com/jkeifer/transgribe"
-  url "https://github.com/jkeifer/transgribe/releases/download/v0.2.0/gribe"
-  version "0.2.0"
-  sha256 "0d976195f0d82a13d6aa2d78333a448ad173859db4d8aba974da4cc5463ce7b9"
+  url "https://github.com/jkeifer/transgribe/releases/download/v0.3.0/gribe"
+  version "0.3.0"
+  sha256 "dcf185a224d6f5c18d5c9c03e7308b445167f4cd4ea96168f0892febd4c2b5da"
   license "MIT"
 
   depends_on :macos
